@@ -17,4 +17,5 @@ Example of creating an application is [here](https://www.youtube.com/watch?v=q4I
 ### Components ###
 1. [Tomcat 8](https://tomcat.apache.org/download-80.cgi). Configuration steps [here](https://www.google.by/?gws_rd=ssl#q=how+to+configure+tomcat);
 2. [IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/download/#section=windows).
+3. [PostgreSQL 9.5.0](http://www.enterprisedb.com/products-services-training/pgdownload#windows)
 
