@@ -11,7 +11,7 @@
 2. Hibernate;
 3. Interaction of struts2 and spring frameworks.
 All necessary information can be found [here](http://www.tutorialspoint.com/struts_2).
-[Example of creating an application](https://www.youtube.com/watch?v=q4IhM4GBhF8).
+Example of creating an application is [here](https://www.youtube.com/watch?v=q4IhM4GBhF8).
 
 ### Components ###
 1. [Tomcat 8](https://tomcat.apache.org/download-80.cgi). Configuration steps [here](https://www.google.by/?gws_rd=ssl#q=how+to+configure+tomcat);
