@@ -1,10 +1,10 @@
 ## KickStarter wiki ##
 
 ### Getting started ##
-1.Learn to use youtrack [here](http://watercolorgames.myjetbrains.com/youtrack/dashboard?tab=learn+youtrack)
+1.Learn to use youtrack [here](http://watercolorgames.myjetbrains.com/youtrack/dashboard?tab=learn+youtrack).
 
 ### Getting started as a developer ###
-1.Set up the development environment
+1.Set up the development environment.
 
 ### Investigation ###
 1. Struts2;
@@ -14,6 +14,6 @@ All necessary information can be found [here](http://www.tutorialspoint.com/stru
 [Example of creating an application](https://www.youtube.com/watch?v=q4IhM4GBhF8).
 
 ### Components ###
-1.[Tomcat 8](https://tomcat.apache.org/download-80.cgi). [Configuration](https://www.google.by/?gws_rd=ssl#q=how+to+configure+tomcat).
-2.[IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/download/#section=windows)
+1.[Tomcat 8](https://tomcat.apache.org/download-80.cgi). Configuration steps[here](https://www.google.by/?gws_rd=ssl#q=how+to+configure+tomcat);
+2.[IntelliJ IDEA Ultimate](https://www.jetbrains.com/idea/download/#section=windows).
 
