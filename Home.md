@@ -1,6 +1,6 @@
-KickStarter wiki
+# KickStarter wiki #
 
-Getting started
+## Getting started ##
 1.Learn to use youtrack [here](http://watercolorgames.myjetbrains.com/youtrack/dashboard?tab=learn+youtrack)
 
 Getting started as a developer
