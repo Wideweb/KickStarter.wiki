@@ -7,11 +7,10 @@
 1. Set up the development environment.
 
 ### Investigation ###
-1. Struts2;
+1. Spring;
 2. Hibernate;
-3. Interaction of struts2 and spring frameworks.
 
-All necessary information can be found [here](http://www.tutorialspoint.com/struts_2).
+All necessary information can be found [here](http://www.tutorialspoint.com/spring).
 Example of creating an application is [here](https://www.youtube.com/watch?v=q4IhM4GBhF8).
 
 ### Components ###
